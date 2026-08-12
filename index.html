@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macro Home Store | مصمم ومقايسة المطابخ ووحدات الحمام</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Branding -->
+    <header class="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3 space-x-reverse">
+                <div class="bg-amber-600 text-white font-black text-xl px-3 py-1.5 rounded-xl shadow-md">MH</div>
+                <div>
+                    <h1 class="font-extrabold text-lg text-gray-900 leading-tight">Macro Home Store</h1>
+                    <p class="text-xs text-amber-600 font-semibold">بإشراف وتقديم: Swiftwarm Digital Agency</p>
+                </div>
+            </div>
+            <span class="bg-amber-50 text-amber-700 text-xs font-bold px-3 py-1 rounded-full border border-amber-200">عينة تجريبية لاختبار الكفاءة</span>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-4xl mx-auto px-4 py-8">
+        
+        <!-- Intro Hero -->
+        <div class="bg-gradient-to-r from-gray-900 to-gray-800 text-white rounded-3xl p-6 sm:p-8 mb-8 shadow-xl relative overflow-hidden">
+            <div class="relative z-10">
+                <h2 class="text-2xl sm:text-3xl font-black mb-3">مصمم المطابخ ووحدات الحمام الذكي</h2>
+                <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-4">هذه العينة الرقمية توضح كيف سيقوم عملاؤك بحساب المقايسات الفورية وتحديد مواقعهم لطلب رفع المقاسات الهندسية بضغطة زر واحدة.</p>
+            </div>
+            <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-amber-600 rounded-full opacity-25 blur-2xl"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Configurator Form (2 Columns) -->
+            <div class="md:col-span-2 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-gray-100">
+                <h3 class="text-lg font-bold text-gray-900 mb-6 flex items-center">
+                    <span class="bg-amber-600 w-2.5 h-6 rounded-full ml-2"></span>
+                    حاسبة المقايسة والتصميم التفاعلي
+                </h3>
+
+                <form id="kitchenForm" class="space-y-6">
+                    <!-- Product Type -->
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">اختر نوع الوحدة:</label>
+                        <select id="productType" class="w-full bg-gray-50 border border-gray-200 rounded-2xl px-4 py-3 text-sm font-semibold focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                            <option value="kitchen">مطبخ خشبي متكامل (سفلي + علوي)</option>
+                            <option value="bathroom">وحدة حوض حمام خشبية فاخرة</option>
+                            <option value="dressing">خزانة ملابس / Dressing Room</option>
+                        </select>
+                    </div>
+
+                    <!-- Wood Material & Pricing -->
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2">نوع الخشب والتشطيب:</label>
+                        <select id="material" class="w-full bg-gray-50 border border-gray-200 rounded-2xl px-4 py-3 text-sm font-semibold focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                            <option value="3500">كونتر ملاحم تشطيب أستر فخم (3500 جنيه للمتر)</option>
+                            <option value="4200">أخشاب طبيعية مسكية معالجة ضد الرطوبة (4200 جنيه للمتر)</option>
+                            <option value="2800">إم دي إف مدروس عالي الجودة (2800 جنيه للمتر)</option>
+                        </select>
+                    </div>
+
+                    <!-- Dimensions -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">الطول الإجمالي (متر):</label>
+                            <input type="number" id="width" step="0.1" min="0.5" value="3" class="w-full bg-gray-50 border border-gray-200 rounded-2xl px-4 py-3 text-sm font-semibold focus:ring-2 focus:ring-amber-500 focus:outline-none" placeholder="مثال: 3">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">الارتفاع التقريبي (متر):</label>
+                            <input type="number" id="height" step="0.1" min="0.5" value="2.1" class="w-full bg-gray-50 border border-gray-200 rounded-2xl px-4 py-3 text-sm font-semibold focus:ring-2 focus:ring-amber-500 focus:outline-none" placeholder="مثال: 2.1">
+                        </div>
+                    </div>
+                    <p class="text-xs text-amber-700 bg-amber-50 p-3 rounded-xl border border-amber-200">*(ملحوظة تجارية دقيقة: أي بند أو قطعة تقل مساحتها عن متر مربع تحسب كـ متر مربع كامل وفق سياسة المصنع).*</p>
+
+                    <!-- Client Location Feature -->
+                    <div class="pt-4 border-t border-gray-100">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">📍 موقعك لتوجيه المختصين لرفع المقاسات:</label>
+                        <div class="flex gap-2">
+                            <input type="text" id="clientLocation" placeholder="اكتب العنوان بالتفصيل أو اضغط زر تحديد الموقع" class="flex-1 bg-gray-50 border border-gray-200 rounded-2xl px-4 py-3 text-sm font-semibold focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                            <button type="button" onclick="getLocation()" class="bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold px-4 py-3 rounded-2xl text-xs transition duration-200 flex items-center gap-1 whitespace-nowrap">
+                                📍 تحديد موقعي
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Price Summary & WhatsApp Action (1 Column) -->
+            <div class="bg-gray-900 text-white rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xl">
+                <div>
+                    <h3 class="text-base font-extrabold text-amber-500 mb-6 uppercase tracking-wider">ملخص المقايسة التقديرية</h3>
+                    
+                    <div class="space-y-4 mb-6">
+                        <div class="flex justify-between text-sm pb-3 border-b border-gray-800">
+                            <span class="text-gray-400">المساحة المحسوبة:</span>
+                            <span id="resArea" class="font-bold">0 متر مربع</span>
+                        </div>
+                        <div class="flex justify-between text-sm pb-3 border-b border-gray-800">
+                            <span class="text-gray-400">سعر المتر الأساسي:</span>
+                            <span id="resRate" class="font-bold">0 جنيه</span>
+                        </div>
+                        <div class="flex justify-between text-lg pt-2">
+                            <span class="font-bold text-white">التكلفة التقريبية:</span>
+                            <span id="resTotal" class="font-extrabold text-amber-400">0 جنيه</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">هذا السعر مبدئي يشمل الخامات والتصميم، ويتم الاعتماد النهائي بعد زيارة فريق المعاينة ورفع المقاسات الميدانية.</p>
+                </div>
+
+                <div class="mt-8">
+                    <button type="button" onclick="sendToWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold py-4 px-6 rounded-2xl shadow-lg transition duration-200 flex items-center justify-center space-x-2 space-x-reverse text-base">
+                        <span>إرسال المقايسة وطلب المختص واتساب</span>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-6 text-xs text-gray-400 border-t border-gray-100 mt-12">
+        جميع الحقوق محفوظة © 2026 - تم تطوير العينة لـ Macro Home Store بواسطة <span class="text-amber-600 font-bold">Swiftwarm</span>
+    </footer>
+
+    <!-- Calculator Logic Script -->
+    <script>
+        function calculate() {
+            const productType = document.getElementById('productType').value;
+            const rate = parseFloat(document.getElementById('material').value);
+            let width = parseFloat(document.getElementById('width').value) || 0;
+            let height = parseFloat(document.getElementById('height').value) || 0;
+
+            let rawArea = width * height;
+            if(productType === 'bathroom') {
+                rawArea = width > 0 ? width : 1;
+            }
+
+            // تطبيق القاعدة التجارية: أي بند أقل من متر مربع يحسب كـ متر مربع كامل
+            let finalArea = rawArea < 1 ? 1 : Math.ceil(rawArea * 10) / 10;
+            let totalCost = finalArea * rate;
+
+            document.getElementById('resArea').innerText = finalArea + " متر مربع";
+            document.getElementById('resRate').innerText = rate.toLocaleString() + " جنيه";
+            document.getElementById('resTotal').innerText = totalCost.toLocaleString() + " جنيه";
+        }
+
+        function getLocation() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(function(position) {
+                    let lat = position.coords.latitude;
+                    let lon = position.coords.longitude;
+                    document.getElementById('clientLocation').value = `إحداثيات الموقع GPS: ${lat.toFixed(4)}, ${lon.toFixed(4)}`;
+                }, function(error) {
+                    alert('تعسّر جلب الموقع تلقائياً، يرجى كتابة العنوان أو المنطقة بوضوح.');
+                });
+            } else {
+                alert('خاصية تحديد الموقع غير مدعومة في متصفحك.');
+            }
+        }
+
+        function sendToWhatsApp() {
+            const product = document.getElementById('productType').options[document.getElementById('productType').selectedIndex].text;
+            const total = document.getElementById('resTotal').innerText;
+            const area = document.getElementById('resArea').innerText;
+            const location = document.getElementById('clientLocation').value || 'لم يتم تحديد العنوان بعد';
+
+            const message = `مرحباً Macro Home Store 🏠\nأرغب في تأكيد مقايسة وطلب معاينة ورفع مقاسات:\n\n- نوع الوحدة: ${product}\n- المساحة المحسوبة: ${area}\n- التكلفة التقريبية: ${total}\n- موقع / عنوان العميل: ${location}\n\nبرجاء التواصل معي لتأكيد الميعاد.`;
+            
+            const phone = "00201016547978";
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        document.getElementById('productType').addEventListener('change', calculate);
+        document.getElementById('material').addEventListener('change', calculate);
+        document.getElementById('width').addEventListener('input', calculate);
+        document.getElementById('height').addEventListener('input', calculate);
+
+        calculate();
+    </script>
+</body>
+</html>
