@@ -1,18 +1,11 @@
 # Remote Audio
 
-Consent-based remote audio capture and controller PWA. Built with Next.js, TypeScript and MediaRecorder. The capture phone requires an explicit microphone permission and displays recording status. Blackout is a visual dimming overlay only; it does not bypass browser or operating-system privacy indicators or guarantee background recording.
+Consent-based remote audio capture and controller PWA. Next.js frontend with MediaRecorder, explicit microphone permission, visible recording state and visual blackout mode. The blackout overlay does not bypass OS privacy indicators and does not guarantee background recording.
 
-## Architecture
-- Next.js frontend on Vercel.
-- Separate persistent WebSocket signaling service (Render/Railway or equivalent).
-- `NEXT_PUBLIC_SIGNALING_URL` points to the WSS endpoint.
-- Recording storage is local-only in the initial prototype; remote upload, retention TTL and deletion require a secure storage backend.
+## Deployment
+Frontend: Vercel. Signaling: separate persistent WebSocket host. Set `NEXT_PUBLIC_SIGNALING_URL` to the WSS endpoint. The prototype stores recordings locally in browser memory; remote transfer, authentication, TTL storage and deletion are not yet enabled.
 
 ## Run
-`npm install && npm run dev`
+`npm install && npm run dev` / `npm run build`.
 
-## Build
-`npm run build`
-
-## Privacy
-Only record with the knowledge and consent of everyone involved. Browser and OS microphone indicators remain enabled. Mobile browsers may suspend capture when backgrounded or locked.
+Only record with the knowledge and consent of everyone involved.
