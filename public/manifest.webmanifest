@@ -1,0 +1,11 @@
+{
+  "name": "Remote Audio",
+  "short_name": "RemoteAudio",
+  "description": "تحكم معلن في التسجيل الصوتي بين جهازين",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080b12",
+  "theme_color": "#080b12",
+  "lang": "ar",
+  "dir": "rtl"
+}
